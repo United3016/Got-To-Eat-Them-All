@@ -1,0 +1,48 @@
+Food Runner – Commit History
+Developer: Jawad Hameed
+Course: Mobile Application Development
+Project: Group Project #2 – The Food Runner
+Project Nickname: Got To Eat Them All!
+
+--------------------------------------------------
+12/08/2025
+--------------------------------------------------
+5:45 PM – Project folder created in Visual Studio Code
+5:50 PM – Flutter project initialized (flutter create)
+6:05 PM – Git repository initialized (git init)
+6:15 PM – Default Flutter demo removed
+6:25 PM – main.dart updated to load Food Runner app
+6:40 PM – Folder structure created (screens, models, services, widgets)
+
+--------------------------------------------------
+12/09/2025
+--------------------------------------------------
+6:00 PM – Login screen UI implemented
+6:20 PM – Role selection dropdown added (Customer, Restaurant, Driver)
+6:40 PM – Role-based navigation logic completed
+7:05 PM – Customer home screen created
+7:25 PM – Restaurant dashboard UI created
+7:45 PM – Driver dashboard UI created
+
+--------------------------------------------------
+12/10/2025
+--------------------------------------------------
+6:10 PM – Order tracking screen added
+6:30 PM – Navigation from customer to order tracking implemented
+6:50 PM – Data models created (User, Order, Restaurant)
+7:15 PM – UI cleanup and consistency updates
+
+--------------------------------------------------
+12/11/2025
+--------------------------------------------------
+6:00 PM – Service layer placeholders added (Auth, Order, Location)
+6:30 PM – Widget components created (CustomButton, OrderCard)
+7:00 PM – Project testing across all roles
+7:20 PM – Bug fixes and navigation testing
+
+--------------------------------------------------
+12/12/2025
+--------------------------------------------------
+5:30 PM – Final UI review and cleanup
+5:50 PM – Commit history documentation written
+6:05 PM – Final project verification and submission preparation

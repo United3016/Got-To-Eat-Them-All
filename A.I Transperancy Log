@@ -1,0 +1,64 @@
+AI TRANSPARENCY LOG – FOOD RUNNER PROJECT
+
+
+--------------------------------------------------
+Areas Independently Designed and Implemented By Mr
+--------------------------------------------------
+- Project idea and core concept (Food Runner ecosystem)
+- System architecture and multi-role design (Customer, Restaurant, Driver)
+- UI layout decisions and navigation flow
+- Folder structure and file organization
+- Flutter widget implementation
+- Model definitions (User, Order, Restaurant)
+- Presentation content and explanations
+- Commit history tracking and documentation
+
+
+--------------------------------------------------
+Limited AI Assistance (Verification & Double-Checking Only)
+--------------------------------------------------
+AI tools were consulted ONLY in the following scenarios:
+
+
+1. Flutter Syntax Verification
+- Used to confirm correct widget nesting and syntax
+- Ensured MaterialApp and Navigator usage followed best practices
+
+
+2. Role-Based Navigation Logic Review
+- Double-checked conditional navigation logic
+- Verified screen routing matched selected user roles
+
+
+3. Conceptual Review of Advanced Features
+- Reviewed ideas for live GPS tracking integration
+- Confirmed feasibility of route optimization using APIs
+
+
+4. Presentation Formatting Suggestions
+- Minor guidance on how to clearly explain technical concepts
+- No slides or content were auto-generated
+
+
+--------------------------------------------------
+Explicit Non-Use of AI
+--------------------------------------------------
+AI tools were NOT used to:
+- Generate the complete application
+- Write full source files automatically
+- Design UML diagrams without human input
+- Create commit history retroactively
+- Produce final presentation material
+
+
+--------------------------------------------------
+Statement of Academic Integrity
+--------------------------------------------------
+I confirm that this project reflects my own understanding, effort, and
+implementation. AI tools were used responsibly and minimally, only as a
+secondary verification resource for complex or error-prone sections.
+
+
+Signed:
+Jawad Hameed
+Date: 12/12/2025
